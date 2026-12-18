@@ -1,35 +1,35 @@
 {
-  "run_state": "idle",
-  "started_at": "2026-12-17T11:40:19Z",
-  "finished_at": "2026-12-17T12:17:56Z",
+  "run_state": "running",
+  "started_at": "2026-12-18T11:17:28Z",
+  "finished_at": null,
   "error": null,
   "note": "",
   "grids": {
     "2a3c": {
-      "state": "done",
-      "started_at": "2026-12-17T11:40:19Z",
-      "finished_at": "2026-12-17T12:17:56Z",
+      "state": "running",
+      "started_at": "2026-12-18T11:17:28Z",
+      "finished_at": null,
       "error": null,
       "last_scan_at": "2026-12-17T12:17:56Z"
     },
     "2a3c-mhot": {
-      "state": "done",
-      "started_at": "2026-12-17T11:40:19Z",
-      "finished_at": "2026-12-17T12:17:56Z",
+      "state": "running",
+      "started_at": "2026-12-18T11:17:28Z",
+      "finished_at": null,
       "error": null,
       "last_scan_at": "2026-12-17T12:17:56Z"
     },
     "4a1c": {
-      "state": "done",
-      "started_at": "2026-12-17T11:40:19Z",
-      "finished_at": "2026-12-17T12:17:56Z",
+      "state": "running",
+      "started_at": "2026-12-18T11:17:28Z",
+      "finished_at": null,
       "error": null,
       "last_scan_at": "2026-12-17T12:17:56Z"
     },
     "4a1c-mhot": {
-      "state": "done",
-      "started_at": "2026-12-17T11:40:19Z",
-      "finished_at": "2026-12-17T12:17:56Z",
+      "state": "running",
+      "started_at": "2026-12-18T11:17:28Z",
+      "finished_at": null,
       "error": null,
       "last_scan_at": "2026-12-17T12:17:56Z"
     }
